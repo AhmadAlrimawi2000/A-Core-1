@@ -1,0 +1,1 @@
+- A technician must ensure that every component of a computer is installed correctly and safely
